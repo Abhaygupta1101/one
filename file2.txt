@@ -1,2 +1,2 @@
 this is my second file in the git repository.
-adding more content to file two.
+adding more content to file two .
